@@ -1,0 +1,2 @@
+# El historial de la sesión se guarda byte a byte: git no le convierte los finales de línea.
+*.jsonl -text
